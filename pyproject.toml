@@ -1,0 +1,16 @@
+[project]
+name = "dashgen"
+version = "0.1.0"
+description = "Grafana dashboards as Python code"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+dashgen = "dashgen.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["dashgen"]
